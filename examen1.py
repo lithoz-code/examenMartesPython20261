@@ -224,3 +224,20 @@ if login():
     crear_usuarios_servicio()
 
     menu()
+
+# ===============================
+# PROMPT
+#Necesito que me ayudes a generar el codigo en python para los siguientes modulos utilizando funciones ,
+#flujo de control y funciones def, además de esto necesito que utilicemos los metodos 
+#insert, append, insert, remove, pop y sort solo si son necesarios.
+#necesito que el programa tenga un menu principal con las siguientes opciones:
+#1. Mostrar usuarios 
+#2. Organizar consumo
+#3. Gestionar lista
+
+
+
+
+
+
+# ===============================
